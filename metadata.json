@@ -1,0 +1,6 @@
+{
+  "name": "Smart Kisan",
+  "description": "Mobile-first offline-capable Kannada and English agricultural companion for Karnataka farmers: Open-Meteo weather forecasts, Agmarknet mandi prices, price alerts, and soil health tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
